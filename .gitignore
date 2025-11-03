@@ -1,0 +1,56 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# --- Virtual Environment ---
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+
+# --- IDEs / Editors ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs / Debug ---
+*.log
+logs/
+debug.log
+
+# --- FAISS Index / Cache ---
+*.faiss
+*.pkl
+*.bin
+cache/
+faiss_index/
+vectorstore/
+
+# --- Environment Variables ---
+.env
+.env.local
+.env.*.local
+
+# --- PDFs / Data ---
+*.pdf
+data/
+uploads/
+tmp/
+temp/
+
+# --- Jupyter / Colab ---
+.ipynb_checkpoints/
+
+# --- Compiled ---
+build/
+dist/
+*.egg-info/
